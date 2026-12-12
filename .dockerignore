@@ -1,8 +1,6 @@
 .git
 .idea
 .mvn
-src
-target/*
-!target/*.jar
+target
 README.md
 HELP.md
